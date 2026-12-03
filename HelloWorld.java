@@ -68,5 +68,5 @@ class Subtraction {
         System.out.println("Difference: " + difference);
     }
       }
-by haftom gebrehiwet
+
       
